@@ -1,0 +1,98 @@
+// Local mock product dataset used when "Mock Data" source is selected.
+// Each entry mirrors the shape returned by the live API so the rest of the
+// app can treat both sources uniformly.
+
+export const mockProducts = [
+  {
+    id: 'mock-1',
+    title: 'Wireless Noise-Cancelling Headphones',
+    price: 199.99,
+    description:
+      'Over-ear Bluetooth headphones with active noise cancellation, 30-hour battery life, and plush memory-foam ear cushions.',
+    image: 'https://images.pexels.com/photos/3394651/pexels-photo-3394651.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'AudioHub Store',
+    sellerUrl: 'https://audiohub-store.com/headphones',
+    rating: 4.6,
+    category: 'Electronics',
+  },
+  {
+    id: 'mock-2',
+    title: 'Smart Fitness Watch',
+    price: 89.5,
+    description:
+      'Water-resistant fitness tracker with heart-rate monitor, GPS, sleep tracking, and a 7-day battery.',
+    image: 'https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'FitGear',
+    sellerUrl: 'https://fitgear.example/watch',
+    rating: 4.3,
+    category: 'Electronics',
+  },
+  {
+    id: 'mock-3',
+    title: 'Stainless Steel Chef Knife 8"',
+    price: 42.0,
+    description:
+      'High-carbon stainless steel chef knife with an ergonomic pakkawood handle. Razor-sharp edge.',
+    image: 'https://images.pexels.com/photos/2664216/pexels-photo-2664216.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'KitchenPro',
+    sellerUrl: 'https://kitchenpro.shop/knife',
+    rating: 4.8,
+    category: 'Home',
+  },
+  {
+    id: 'mock-4',
+    title: 'Mechanical RGB Keyboard',
+    price: 119.99,
+    description:
+      'Hot-swappable mechanical keyboard with RGB backlight, blue switches, and an aluminum frame.',
+    image: 'https://images.pexels.com/photos/2115256/pexels-photo-2115256.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'KeyCraft',
+    sellerUrl: 'https://keycraft.top/rgb',
+    rating: 4.4,
+    category: 'Electronics',
+  },
+  {
+    id: 'mock-5',
+    title: 'Cotton Crew T-Shirt (Pack of 3)',
+    price: 29.99,
+    description: 'Soft breathable cotton t-shirts in classic colors. Machine washable.',
+    image: 'https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'BasicWear',
+    sellerUrl: 'https://basicwear.xyz/deals',
+    rating: 4.1,
+    category: 'Apparel',
+  },
+  {
+    id: 'mock-6',
+    title: 'Ceramic Pour-Over Coffee Set',
+    price: 54.0,
+    description: 'Ceramic dripper, glass carafe, and reusable stainless filter for rich pour-over coffee.',
+    image: 'https://images.pexels.com/photos/2074130/pexels-photo-2074130.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'BrewLab',
+    sellerUrl: 'https://brewlab.click/free',
+    rating: 4.7,
+    category: 'Home',
+  },
+  {
+    id: 'mock-7',
+    title: 'USB-C 100W GaN Charger',
+    price: 39.99,
+    description: 'Compact GaN charger with two USB-C ports and one USB-A port. Travel-ready.',
+    image: 'https://images.pexels.com/photos/4560540/pexels-photo-4560540.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'PowerTech',
+    sellerUrl: 'https://powertech.example/charger',
+    rating: 4.5,
+    category: 'Electronics',
+  },
+  {
+    id: 'mock-8',
+    title: 'Yoga Mat 6mm Non-Slip',
+    price: 24.5,
+    description: 'Eco-friendly TPE yoga mat with extra cushioning and a carrying strap.',
+    image: 'https://images.pexels.com/photos/3823039/pexels-photo-3823039.jpeg?auto=compress&cs=tinysrgb&w=600',
+    seller: 'ZenFit',
+    sellerUrl: 'https://zenfit.example/mat',
+    rating: 4.2,
+    category: 'Fitness',
+  },
+];
